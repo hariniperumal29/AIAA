@@ -1,0 +1,108 @@
+Topic 2 of 49: Salesforce's Three Waves of AI
+
+This topic explains how Salesforce's AI technology evolved through three major waves.
+First, understand the basic idea:
+Salesforce introduced AI capabilities in stages. Initially, AI helped businesses predict outcomes. 
+Later, it started generating content. Now, AI agents can independently perform tasks.
+Salesforce Launches Next Generation of Einstein, Bringing a Conversational
+AI Assistant to Every CRM Application and Customer Experience - Salesforce
+
+------------------------------------------------------------------------------------------------------
+Wave 1 – Predictive AI
+Predict
+AI predicts what might happen using existing data.
+Flat Illustration of a AI Robot Generating Digital Content
+
+Wave 2 – Generative AI
+Generate
+AI creates new content such as emails, summaries and responses.
+AutoGPT: The Ultimate Guide to Autonomous AI Agents | by Diverse Dreamscapes Insights | Medium
+
+Wave 3 – Autonomous Agents
+Act
+AI agents can understand goals, make decisions and perform tasks.
+--------------------------------------------------------------------------
+1. Wave 1 – Predictive AI (Salesforce Einstein)
+Enhance Outcomes with Einstein Predictions in Salesforce
+trailhead.salesforce.com
+Meaning:
+Predictive AI uses historical data, patterns and machine learning to predict future outcomes.
+In simple words:
+
+It studies previous data and predicts what is likely to happen next.
+Salesforce Einstein
+Salesforce started its AI work in 2014.
+It developed an in-house AI research team.
+Its goal was to bring AI capabilities into CRM (Customer Relationship Management).
+
+Salesforce Einstein helps businesses:
+Sell smarter: Predict which customers are more likely to purchase.
+Serve smarter: Help customer service teams understand and address customer needs.
+Engage smarter: Understand customer behavior and improve interactions.
+
+Example
+Imagine a company has 1,000 customers.
+Salesforce Einstein analyzes their previous purchases, interactions and activities.
+It predicts which customers are more likely to buy a product.
+The sales team can focus on those customers.
+Remember: Predictive AI = Predicting what may happen.
+---------------------------------------------------------------------------------------------
+2. Wave 2 – Generative AI
+
+Meaning:
+Generative AI is a type of AI that creates new content based on the instructions and information provided to it.
+Unlike predictive AI, which mainly predicts outcomes, generative AI produces content.
+What can it generate?
+Emails
+Text
+Summaries
+Reports
+Responses
+Other forms of content
+Salesforce GPT products
+Salesforce introduced GPT-powered capabilities to improve business productivity.
+Your PPT highlights examples such as:
+1. Deal Insights
+AI provides useful information about a sales deal to help salespeople understand its progress.
+2. Account Summaries
+AI summarizes customer account information so employees can quickly understand the customer.
+3. Briefings
+AI prepares short summaries containing important information before a meeting or customer interaction.
+Example
+A salesperson has a long customer conversation containing 50 messages.
+Instead of reading all 50 messages, generative AI can create a short summary highlighting:
+Customer requirements.
+Previous discussions.
+Important issues.
+Next steps.
+Remember: Generative AI = Generating new content.
+---------------------------------------------------------------------------------------------------------------
+3. Wave 3 – Autonomous Agents (Agentforce)
+How Agents Can Take Smarter Actions With Prompt Builder
+salesforce.com
+Meaning:
+Autonomous AI agents are AI systems that can understand a goal, decide what actions 
+are required and perform tasks to achieve that goal.
+In simple words:
+Instead of only predicting or generating content, an AI agent can actually perform work.
+Important capabilities
+Understand user requests.
+Make decisions based on context.
+Perform predefined actions.
+Interact with business systems.
+Communicate with other agents.
+Your PPT specifically mentions that agents can communicate with each other and perform tasks.
+Salesforce Agentforce examples
+Example 1: Agentforce for Sales
+Imagine a salesperson has communicated with a customer several times.
+Agentforce can:
+Analyze previous customer communications.
+Understand the account activity.
+Prepare a suitable follow-up sales email.
+Example 2: Agentforce for Service
+Imagine a customer asks a question through a customer service chat.
+Agentforce can:
+Understand the customer's question.
+Use relevant customer and business context.
+Provide a contextual, AI-generated response.
+Remember: Autonomous Agents = Understanding + Decision-making + Performing tasks.
